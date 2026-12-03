@@ -1,0 +1,6 @@
+Django==5.0.2
+djangorestframework==3.15.1
+djangorestframework-simplejwt==5.3.0
+requests>=2.30
+python-decouple
+psycopg2-binary
